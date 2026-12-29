@@ -1,0 +1,10 @@
+{
+    "Gradient Boosting": {
+        "sampler": "passthrough",
+        "model__subsample": 1.0,
+        "model__n_estimators": 150,
+        "model__min_samples_leaf": 2,
+        "model__max_depth": 2,
+        "model__learning_rate": 0.1
+    }
+}

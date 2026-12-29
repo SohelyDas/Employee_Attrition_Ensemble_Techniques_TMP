@@ -1,0 +1,46 @@
+Feature,Importance
+num__TotalWorkingYears,0.11005069602436997
+cat__OverTime_No,0.10865228514972362
+num__MonthlyIncome,0.1058332272112073
+num__StockOptionLevel,0.06298387908736314
+num__YearsWithCurrManager,0.05148747928655641
+num__JobInvolvement,0.04637038695035874
+num__EnvironmentSatisfaction,0.045098549813426224
+num__JobLevel,0.038177764823911164
+num__DistanceFromHome,0.0358361299635602
+num__DailyRate,0.03305254822683177
+num__NumCompaniesWorked,0.03282735521064982
+cat__JobRole_Laboratory Technician,0.03228769431473631
+num__JobSatisfaction,0.03217260879336425
+cat__OverTime_Yes,0.031070086313094686
+num__WorkLifeBalance,0.02748652231183803
+cat__BusinessTravel_Travel_Frequently,0.025818194922846562
+num__RelationshipSatisfaction,0.023350627498698578
+cat__Department_Research & Development,0.019966427722678235
+num__HourlyRate,0.017031623979879496
+num__MonthlyRate,0.015735200555721456
+cat__JobRole_Research Scientist,0.013704430994242244
+cat__JobRole_Sales Executive,0.012734658251942765
+num__TrainingTimesLastYear,0.011500236559933872
+num__YearsAtCompany,0.010018595440798604
+num__YearsSinceLastPromotion,0.009733327621931223
+cat__EducationField_Technical Degree,0.009572723629694031
+cat__JobRole_Sales Representative,0.009062443113767525
+cat__JobRole_Human Resources,0.006716895438281596
+num__YearsInCurrentRole,0.005474749484694917
+cat__BusinessTravel_Non-Travel,0.004923905844949678
+cat__EducationField_Marketing,0.004256054308292993
+num__PercentSalaryHike,0.0023435592938144383
+cat__EducationField_Human Resources,0.0016908866835957986
+cat__JobRole_Research Director,0.001111411007951239
+cat__EducationField_Life Sciences,0.0010352593493692004
+num__Education,0.0008315748159240129
+num__PerformanceRating,0.0
+cat__Department_Sales,0.0
+cat__Department_Human Resources,0.0
+cat__BusinessTravel_Travel_Rarely,0.0
+cat__EducationField_Medical,0.0
+cat__JobRole_Healthcare Representative,0.0
+cat__EducationField_Other,0.0
+cat__JobRole_Manager,0.0
+cat__JobRole_Manufacturing Director,0.0
